@@ -1,1 +1,34 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"UHTk/uYhiWI7OReS","ciphertext":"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"}
+{
+  "competitor_id": "gemo",
+  "platform": "天猫",
+  "shop_name": "GEMO金茉旗舰店",
+  "shop_url": "https://gemomrgj.tmall.com",
+  "captured_at": "2026-10-21T01:41:24.682Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "GEMO金茉经典抗皱美容仪家用面部提拉超深度紧致提拉",
+    "GEMO金茉复配水光炮抗皱美白紧致美容仪",
+    "【总裁特批加码！】GEMO金茉4R胶原机家用提拉紧致抗皱脸部美容仪",
+    "【外补胶原】GEMO金茉精华胶原冻4R胶原机搭配使用大厂同源",
+    "【双11抢先购】GEMO金茉冷光机面部冷提拉焕亮抗皱美容仪",
+    "【重磅新品】GEMO金茉双舱粉白瓶2025全新极速焕白黑科技面部精华",
+    "GEMO金茉购物金",
+    "GEMO金茉AI智能水光仪水光弹全球巨头料体套餐",
+    "【总裁特批加码】GEMO金茉AI智能眼综合仪淡眼纹黑眼圈眼部美眼仪",
+    "【前100名付定加赠】GEMO金茉AI智能眼综合仪淡眼纹黑眼圈眼袋"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ],
+  "source_record_file": "gemo-tmall-20261021-observations.json"
+}

@@ -1,0 +1,48 @@
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "天猫",
+  "shop_name": "绽媄娅旗舰店",
+  "shop_url": "https://zhanmeiya.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-12-09T09:37:10.270342+08:00",
+  "capture_status": "partial_capture",
+  "scope": "登录淘宝买家网页逐店核验，并核实所列规格。报价按页面显示，实际结算价待核实。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "绽美娅精华球PDRN能量棒面部保湿修护紧致抗皱次抛精华液绽媄娅",
+      "product_id": "866979537342",
+      "product_url": "https://detail.tmall.com/item.htm?id=866979537342",
+      "sku": "15支 到手24支-新客尝鲜装",
+      "selected_sku_display_price": null,
+      "list_display_price": 252.0,
+      "display_price_kind": "detail",
+      "price_label": "优惠前起价；规格未选中，非最终结算价",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": "15支 到手24支-新客尝鲜装 万人加购 1盒 到手44支 2盒 到手96支 15.0支 能量棒2.0+超能霜（轻盈版",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情可打开，已核验选中规格",
+      "unavailable_reason": "实际结算价及赠品资格待核实",
+      "visible_sku_options_excerpt": "15支 到手24支-新客尝鲜装 万人加购 1盒 到手44支 2盒 到手96支 15.0支 能量棒2.0+超能霜（轻盈版",
+      "evidence": [
+        "daily-refresh-20261209/tmall-frontend-audit.json",
+        "daily-refresh-20261209/tmall-sku-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其他商品及销量排名待核实",
+    "实际结算价待核实",
+    "赠品条件待核实",
+    "选中规格对应金额待核实"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261209/tmall-frontend-audit.json"
+  ]
+}

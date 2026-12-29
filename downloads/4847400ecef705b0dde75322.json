@@ -1,1 +1,16 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"ZIvYjwIP5oyxid73","ciphertext":"651rrq0+I8muvdnVCpIyp/Pi5LF34wCk/pVlnRFjX9MYoFXEwMV1cH7oPrGrkh2x3/zzCTm2ATbaTUFeCQEAS/tW77MaO2xI77tNaONVDlqCNU+vXa9E05911+IUclwJd156nwz5b8YbEvemdL1Qm7z6nZ/bIRbivF6zwtnz3d8u2IOl2CIVsAGhKbCTiPy3MrWFFdlDQVDY3xwVB4KXV5yc3gf83fJ86CO46lAeqFoWmWLZUOlRue3NwFS4v4zM3L2Ga75nydGw2MX7qb8HkYHVssKnQ9XKlb6oqNeSwLu46vuVFUr9tgPyuus1emmQwBGAgbL98vKAzLbbiCddSEUUtLzDPUtmpyBqgDoEggk86LOS3q0PEOaTjQx2pAaYv4AQ0zcN1ws8xxpVxR6pdzPEKekeirjJDEqJI6OiFMH38xCbSrgBJiM2BdsoMORA4QD3vdxaP0Qe7vbiKUV+gEF/ALNu8l9YYTTxpJLbJnLGf6JmJQr/0Z9B3GYmi0LGR+B1FqIMDanDBQqqUQ4kLrO+ec+YBXupjIizt9QiiJ+Lx7UL31PrqCmIwB2DbWFoFa4X82RD8ZKdFJm8hlIQKh25oSpWwICrKvLzV5evx6sgAM5hunYwMDwHMNiLoJ62PYV5fAOJkAXxu3SK4DloKUdHHoR5aZ3XOR7xWiSvYZ93iZcEcTzGYZKS/bURPYNSzaiCec4/ysnCLODMMyzqXegYizIYnXLHQfEehSp839IBo0zdfL7MN7nPKsVo9A5SdHDq0ZF1GGDB55j4ni4Omt9MCJi0j6th/gx2AvTyFpiZQmsQdXBvWoFAFEnERGMqZtOE6Ry4ElgUEYKh"}
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "天猫",
+  "shop_name": "绽媄娅旗舰店",
+  "shop_url": "https://zhanmeiya.tmall.com",
+  "captured_at": "2026-12-17T09:48:25.124790+08:00",
+  "capture_status": "blocked_login_required",
+  "scope": "2026-12-17 已逐店打开旗舰店并尝试商品详情；详情页跳转买家登录，未取得商品规格或价格。",
+  "extraction_method": "Browser Act 当前Chrome已登录网页入口检查",
+  "products": [],
+  "missing": [
+    "淘宝个人买家登录后重开商品详情",
+    "选中SKU与数字价格",
+    "优惠及赠品条件"
+  ]
+}

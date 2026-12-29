@@ -1,0 +1,46 @@
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "天猫",
+  "shop_name": "绽媄娅旗舰店",
+  "shop_url": "https://zhanmeiya.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-11-17T09:38:39.251773+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-11-17 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "绽美娅精华球PDRN能量棒面部保湿修护紧致抗皱次抛精华液绽媄娅",
+      "product_id": "866979537342",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=7&id=866979537342&mi_id=0000ZWD0Yq45TEJDbKjwJlljmmDEN_V3t-0WPk8nnvyqzHI&pisk=g7lqY2cSFId41Bl2jzVNT0WzytFYOSxIjfZ_SV0gloqcCfNZQ0iElZ9xSPcZf0V_InFj_0oib1MjGSwMsuoc1-GZW1ziScLYfEpSkqFTsHtQ_BgxkLjduBc4m70oyySGnLw0U8zv8HtBOCJcr5-2AmNyIoBu8yVgo-X0ZUzLJlVgnsjkzP41mlqmj4Yz2PsGn14cZ_4L7PVGsPXkZy4Vnsf0mz2u2PVgjcVipPcn6gz_nFbJ-JyOTyw4xqqPT4hzoPBxuu5G_bP33kqQ41fiar374IvhTdZnpowQU0A5g5uu7ceK1HCYmJl-QJcBb_3upoNjiWJOxkD-42eiZHfay4uoCRlWYQySZqH7UYKJODPqbJc0UNYtz4kuaAPwBMqne0uLIbxh_zHrDbPSiF9YGvgI6JcDgME7pPoTpftdMo2G4ksTruAo6xSGQ-48zkTyz_JRkVceRPcABOevkzrBo-XOB--bzkT-FOBTh1UzAEAP.&rn=f3df3c861ed9216d95ef24ef40549d79&scene=taobao_shop&spm=a1z10.3-b-s.w4011-25708874955.43.20ee3337ro3LgJ",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 169.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后起价；规格未选中，非最终结算价",
+      "alternative_price": 252.0,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "1盒 到手44支 万人加购 2盒 到手96支 15支 到手24支-新客尝鲜装 推荐 15.0支 能量棒2.0+超能霜（轻盈版",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "页面已享受提示：官方立减12%省31元 券满252减52; 页面可再享提示：满200减25 国家贴息3期免息（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "1盒 到手44支 万人加购 2盒 到手96支 15支 到手24支-新客尝鲜装 推荐 15.0支 能量棒2.0+超能霜（轻盈版",
+      "evidence": [
+        "daily-refresh-20261117/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261117/tmall-frontend-audit.json"
+  ]
+}

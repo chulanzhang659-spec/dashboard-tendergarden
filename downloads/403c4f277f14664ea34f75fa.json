@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"XEY0ocK3VragQRO7","ciphertext":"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"}
+{
+  "competitor_id": "gemo",
+  "platform": "天猫",
+  "shop_name": "GEMO金茉旗舰店",
+  "shop_url": "https://gemomrgj.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-11-24T10:54:06.712615+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-11-24 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "【3天胶原暴涨】GEMO金茉4R胶原机家用提拉紧致抗皱脸部美容仪",
+      "product_id": "828319478332",
+      "product_url": "https://detail.tmall.com/item.htm?id=828319478332&mi_id=00008reOa-FQht-cRv1TVwNRlGVAybzSduj68YzWY5n5Xp0&scene=taobao_shop",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 7674.3,
+      "display_price_kind": "detail",
+      "price_label": "平台加补后起价；规格未选中，非最终结算价",
+      "alternative_price": 10499.0,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "切换大图模式 【再领2罐正装胶原冻】咨询客服参与打卡/揪奖 【胶原礼盒 6个月量】胶原冻150g*2罐+胶原冻70g*1支+胶原冻6g*14颗 推荐 【嗨体联名 7个月用量】嗨体*2组+胶原冻150g*1+胶原冻70g*2+微晶盖*2+次抛*60 【眼面颈7个月用量】胶原冻150g*2罐+胶原冻70g*2+胶原冻膜*2盒+6g胶原冻*14颗 【超级 胶原礼盒 】光盾净化舱+胶原冻70g*2支+胶原冻6g*14颗",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "页面已享受提示：券满3000减250 立减1722元 领政府补贴省852.7; 页面可再享提示：6期免息 约¥1280/期起 5000元以上美容仪 热销榜·第4名（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 【再领2罐正装胶原冻】咨询客服参与打卡/揪奖 【胶原礼盒 6个月量】胶原冻150g*2罐+胶原冻70g*1支+胶原冻6g*14颗 推荐 【嗨体联名 7个月用量】嗨体*2组+胶原冻150g*1+胶原冻70g*2+微晶盖*2+次抛*60 【眼面颈7个月用量】胶原冻150g*2罐+胶原冻70g*2+胶原冻膜*2盒+6g胶原冻*14颗 【超级 胶原礼盒 】光盾净化舱+胶原冻70g*2支+胶原冻6g*14颗",
+      "evidence": [
+        "daily-refresh-20261124/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261124/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "gemo-tmall-20261124-observations.json"
+}

@@ -1,0 +1,62 @@
+{
+  "competitor_id": "pier-auge",
+  "platform": "天猫",
+  "shop_name": "佩尔赫乔官方旗舰店（国内）",
+  "shop_url": "https://peierheqiao.tmall.com/category.htm",
+  "captured_at": "2026-10-20T04:37:33.892Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日正常打开天猫商品详情并复查历史样本首款；选中规格已核验；当日总价只记录完整显示的数值；累计复查历史样本2款",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【回购享30元券】法国佩尔赫乔融雪面膜修护抗皱免洗睡眠涂抹5ml",
+      "product_id": "873576774557",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=0&id=873576774557&mi_id=00001IjJSLCUsUIZVowXtrkYTieefseth0naZYZ1yjrOGj0&ns=1&skuId=5875720994603&xxc=taobaoSearch",
+      "sku": "5ml （融雪面膜5ml） 店长主推",
+      "selected_sku_display_price": 18.9,
+      "price_label": "2026-10-20 选中5ml规格，页面显示平台加补后价；优惠前￥19.9",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "今日商品页未取得可确认的独立赠品条件",
+      "coupon_conditions": "具体领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": null,
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    },
+    {
+      "rank": "旧样本2",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【双11付定】法国佩尔赫乔融雪面膜涂抹式pdrn免洗睡眠紧致抗皱",
+      "product_id": "822640228271",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=0&id=822640228271&mi_id=0000oAqStvMXxa2_EKCxAEawSkEL9WzG28LR6K2c7xDNKdA&ns=1&skuId=6286050286105&xxc=taobaoSearch",
+      "sku": "50.0ml 轻享体验丨5ml*5+精粹水30ml",
+      "selected_sku_display_price": null,
+      "price_label": "预售定金、起价或遮罩价；选中规格总价未完整显示",
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "当日未取得可确认的独立赠品条件",
+      "coupon_conditions": "领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": "选中规格总价未完整显示",
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余历史样本商品及当日销量TOP未核验",
+    "当前赠品、会员及优惠适用条件未完整核验"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [],
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ]
+}

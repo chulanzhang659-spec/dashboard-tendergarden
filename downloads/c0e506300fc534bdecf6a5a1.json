@@ -1,0 +1,143 @@
+[
+  {
+    "capture_key": "pier-auge-2",
+    "competitor_id": "pier-auge",
+    "shop_name": "Pier Augé海外旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=FkQekScp"
+    ],
+    "captured_at": "2026-10-20T01:59:23.767Z",
+    "period": "近30天 (2026/09/20 ~ 2026/10/19)",
+    "metrics": {
+      "销售额": "10w-25w",
+      "销量": "1000-2500",
+      "销售均价": "50-100",
+      "带货商品": "8",
+      "带货视频": "0",
+      "带货直播": "113",
+      "带货达人": "18"
+    },
+    "daily_rows": [
+      {
+        "date": "2026/10/19",
+        "sales": "0",
+        "volume": "0",
+        "orders": "0",
+        "views": "0",
+        "conversion": "--",
+        "products": "3",
+        "active_products": "0",
+        "videos": "0",
+        "lives": "6",
+        "creators": "3"
+      },
+      {
+        "date": "2026/10/18",
+        "sales": "1000-2500",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "463",
+        "conversion": "0-5%",
+        "products": "3",
+        "active_products": "1",
+        "videos": "0",
+        "lives": "4",
+        "creators": "2"
+      },
+      {
+        "date": "2026/10/17",
+        "sales": "2500-5000",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "465",
+        "conversion": "0-5%",
+        "products": "4",
+        "active_products": "3",
+        "videos": "0",
+        "lives": "6",
+        "creators": "4"
+      },
+      {
+        "date": "2026/10/16",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "755",
+        "conversion": "5%-10%",
+        "products": "4",
+        "active_products": "3",
+        "videos": "0",
+        "lives": "4",
+        "creators": "3"
+      },
+      {
+        "date": "2026/10/15",
+        "sales": "1w-2.5w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "1017",
+        "conversion": "5%-10%",
+        "products": "4",
+        "active_products": "3",
+        "videos": "0",
+        "lives": "6",
+        "creators": "5"
+      },
+      {
+        "date": "2026/10/14",
+        "sales": "1000-2500",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "563",
+        "conversion": "0-5%",
+        "products": "4",
+        "active_products": "1",
+        "videos": "0",
+        "lives": "6",
+        "creators": "2"
+      },
+      {
+        "date": "2026/10/13",
+        "sales": "500-1000",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "583",
+        "conversion": "0-5%",
+        "products": "4",
+        "active_products": "1",
+        "videos": "0",
+        "lives": "7",
+        "creators": "3"
+      },
+      {
+        "date": "2026/10/12",
+        "sales": "2500-5000",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "1076",
+        "conversion": "0-5%",
+        "products": "4",
+        "active_products": "3",
+        "videos": "0",
+        "lives": "6",
+        "creators": "3"
+      },
+      {
+        "date": "2026/10/11",
+        "sales": "5000-1w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "1969",
+        "conversion": "5%-10%",
+        "products": "5",
+        "active_products": "5",
+        "videos": "0",
+        "lives": "7",
+        "creators": "3"
+      }
+    ],
+    "identity_status": "bound_profile_differs",
+    "identity_basis": "与既有核验记录店铺链接ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

@@ -1,1 +1,29 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"Gelf+4UyS79G9gGN","ciphertext":"sLUPgrY4joigVY9+xuZMjoywBME31yyFNoxtcv7bRIh9I3+T2X+MVR/kR0SGjPsiaenj1NebSGbfS59utRdd+TwMEUG6RRkvC56jZOPigDN/yk/aAbds0lirCbUvh9agRnGiU6DHfHLjNGNB9t1XmS5+XFxrIECvPkZFKyjjOUfQdS5Gan7zuL+gX6SPuJ7BQRVCmrbpVQgQax/MP0jDYg4Z+D7XvT3hJLvfCttRcsRdhZQy+PZdc/bWoFm8hWZ0jQXcLvFRBxdIKYb7XXVjazrxxhuXwdIQkqvGWaiehaT0jOA5meW+JvEq43CtT7nTdRj2vr/mY5c7OsnnvRyf0297LrHoM6PYBpl9H6dvgG+67eXeCVCUEg/r4cl3TfLTBbpkM42aYPN36Yi49ziwGjm1dCMd3ow9id/ythNo6016iPElwTaoW9NDYN1AcquBmqG+QCeEZ36ydlX4HC2rWkusg/V3fCAIl1wSF1MS4M21dpjEkkmTPnjLbe3/J+7nlNbDlSAyTi0s2DLdQAo++YW0QHXPW7a/hEqtP7enTFzIAtaDzgsoEiYnQvhkD8aI4G8UPRY1JfkIwyL+um5X3oIvx2bf/ke3fjEylMVFynVvoOoQx5ZWR/grpGuDEzGNbhRnJzWs+A4IsIkuyA9BFoDYIaqsg4cNGC5JvfiHTEwpwLKxbX6nzj+2T1p9MFoMTpa+0LiQdPhfVh65Docp8Fhz3y0SgKzslpa1oYQ/rPiiDwdGKF37oRetzuXuyhSr1TXRl8S5QpL/nyROYadduKabbKw5InVlMN+zZ8KC/1Lbq2mS3tbNE+2PvNezPG3T16qM8Zp9iNScIOxCYQGWWRDEOAiWTjSQoR0DmC5rFpPZh2kKzdMHukWcGZ1XWKyPBvRdoQICNKGKO4mYn4Kscl7DWenvby/7XLwRzSi2F4/dvN6YsnsxLh/mc+/No9izwH1rTKH2wB8mRU3ooO2/flfpDXt3N0DK9OMgtv+YW/9bIPqA6JKhi4Lw11hoVGYo8QnJxvG13/fRtFhYZo0zKrz4XN+AjNy6PMb8j8SSWWSlTM8AXJumpA/ZqRL1WVD0XQF05ey8kVy6DrSaXNOQXiPsghWTvpU4/o/cNpe0tPsOHluzuAsDharK0ExWtYf3dzFAZNpoPifoS904iwD00NjoUs/tja4a4ZT7PrSJMNVn8THHM3MLQ+C2RBgTBlNiGnGpSbo2d4FHh1QELuUrpUulyVhfEIoGy2q+ABr3wyRYeBkDR6xeVYoWEzCswwMSwvIdpmQkeIOTQdGopFCEWfA11/CJrGygVwncyF8M9af0Y3QBizfeUOXOjc+kflhlf5Cstjs3M/SuMwyxA1UEeFGoBqxwtHVWOnWJENniEurlyyl22+3Fn0hxFw8Q9UyISG7vCxS0Uw++3DOUayqcDgatJQ5YWKebZK6EUC//fcN9JFRtnGVcs1ZSldchSI+vJy+D56+kN1+rwOf1pHmP9uh6hPRHiEZ2IgUGC769k8jwH8cXcYFrHdhfC03IVEfJI9ef2IwD+AmVhpzFJGD6ITuowkFaQ+N+KOSIIQPGsqLJXnbohQwfSuGyaGbT8JDukIqcu6U/efyZtlcNW59HBUHzc9SdmJ9MvG/4BU8+asApeii1m/raoAQuRA+cV5VIs8LALdavn+02w6U2Mhoz5SA3wudIls/Hkv+KH3EJvdVj01xP4nkER29iqqHSRoew0WBg6kP9KfTw+RnIeJo4ELlpDl1KzoJQQRw89MVEq1KRxvRr6HyYdzY1mjRPnSEOT6q9SqhUIy9eBvgTAEUUKxceWLllNu4/utFxZoTF5pYbd3P61+M="}
+{
+  "competitor_id": "pier-auge",
+  "platform": "天猫",
+  "shop_name": "Pier Augé海外旗舰店（用户提供入口）",
+  "shop_url": "https://pierauge.tmall.hk/shop/view_shop.htm",
+  "captured_at": "2026-10-21T01:44:07.357Z",
+  "capture_status": "partial_capture",
+  "scope": "10月21日逐店打开天猫首页；商品卡片可见，但价格只有¥符号、无数字；买家登录失效，商品详情未能复核",
+  "products": [],
+  "missing": [
+    "今日商品详情与选中SKU数字总价",
+    "优惠及赠品适用条件",
+    "当日销量TOP证据"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "【临期】佩尔赫乔水通道饱水补水保湿面霜5ml",
+    "【官方正品】法国佩尔赫乔眼部精华霜淡化黑眼圈细纹抗皱紧致提拉",
+    "【官方正品】佩尔赫乔PDRN修护防晒霜敏感肌温和50倍防紫外线50ml",
+    "【U先派样】佩尔赫乔PDRN修护防晒SPF50通勤出游修护防晒乳10ml",
+    "【官方正品】佩尔赫乔PDRN修护防晒霜敏感肌温和防紫外线50ml*2"
+  ],
+  "method": "Browser Act Chrome 买家前台正常网页；2026-10-21逐店尝试",
+  "raw_audit_files": [
+    "tmall-storefront-20261021-audit.json",
+    "tmall-known-skus-20261021-audit.json"
+  ],
+  "source_record_file": "pier-auge-tmall-20261021-observations.json"
+}

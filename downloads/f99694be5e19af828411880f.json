@@ -1,0 +1,40 @@
+{
+  "competitor_id": "gemo",
+  "platform": "天猫",
+  "shop_name": "GEMO金茉旗舰店",
+  "shop_url": "https://gemomrgj.tmall.com",
+  "captured_at": "2026-10-23T02:37:59.058Z",
+  "capture_status": "partial_capture",
+  "scope": "10月23日打开已保存商品链接并核对页面当前数字展示价；每店1款样本。未验证选中规格、优惠叠加或赠品资格。",
+  "extraction_method": "Browser Act当前登录Chrome渲染详情页；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": "样本",
+      "rank_basis": "按已保存的商品链接复访，不代表销量排序",
+      "title": "GEMO金茉经典抗皱美容仪家用面部提拉超深度紧致提拉",
+      "product_id": "705788941344",
+      "product_url": "https://detail.tmall.com/item.htm?id=705788941344",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 5499.0,
+      "display_price_kind": "detail",
+      "price_label": "平台加补后展示价；未点选规格、未结算，不能充当SKU价",
+      "coupon_conditions": "满5000减650；官方立减15%省1743元；立减3727元",
+      "promotion_copy": "满5000减650；官方立减15%省1743元；立减3727元",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "raw_product_card": "已售 300+\n可开发票\n多人评价\"整体满意\"\n超2千人加购\n平台加补后\n￥\n5499\n优惠前￥11619\n热卖中\n下单立抢\n已享受:\n满5000减650\n官方立减15%省1743元\n立减3727元\n新增商品价格解释功能\n知道了\n可再享:\n6期免息 约¥917/期起\n预计5小时内发货，预计后天送达\n快递: 免运费\n广东东莞 至 上海市 宝山区 \n退货宝88VIP退货包运费假一赔四极速退款7天无理由退换上门取退\n信用卡支付\n颜色分类\n切换大图模式\n【28天半永久抗衰】抗衰美容仪+金箔凝露100g*4瓶\n推荐\n【全年凝露套餐】抗衰美容仪+金箔凝露100g*7瓶\n数量\n有货\n特色服务\n选购更多\n保障服务\n选购更多\n加入购物车\n领券购买\n收藏\n\n规则协议\n淘宝规则\n平台服务协议\n新手上路\n0元开店\n天猫开店\n商家服务\n付款方式\n快捷支付\n余额宝\n蚂蚁花呗\n淘宝特色\n阿里旺旺\n官方客服\n\n阿里巴巴集团淘宝天猫1688一淘阿里健康全球速卖通阿里巴巴国际站高德飞猪优酷大麦阿里影业钉钉支付宝阿里妈妈阿里",
+      "link_status": "商品详情页已打开；规格及最终到手价未核验",
+      "captured_at": "2026-10-23T02:37:59.058Z",
+      "evidence": [
+        "本机原始快照: work/daily-refresh-20261023/tmall-products/gemo.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品当日详情",
+    "本商品选中SKU价",
+    "赠品适用规格及完整资格",
+    "同规格同条件第二时点比较"
+  ]
+}

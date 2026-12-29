@@ -1,1 +1,50 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"wzHH+7Obu5/c1vIp","ciphertext":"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"}
+{
+  "competitor_id": "gemo",
+  "platform": "抖音",
+  "shop_name": "GEMO金茉官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAAiCg9UDSfB2NxgV039KOs9fWiDbOlbKd54qn9WIr5IFUhM9WNmGDC9X-g81c3MdlT",
+  "live_url": "https://live.douyin.com/514304590352",
+  "captured_at": "2026-11-10T10:36:21.008017+08:00",
+  "capture_status": "partial_capture",
+  "scope": "已逐店打开抖音直播间并读取最多5条商品卡；列表价和活动文案仅作当时快照，选中SKU、赠品资格和销量排名未核验。",
+  "extraction_method": "Browser Act读取正常Chrome网页可见商品列表；未进入结算或读取隐藏接口",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11狂欢购】进阶全效GEMO金茉AI智能大师水光家用淡纹胶原美容仪",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 6479.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "随时结束！5799到手24组！（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "券满7000减893（账号资格待核验）",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11囤货套餐】GEMO金茉AI智能水光搭配水光精华修护紧致补水家用",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 1409.0,
+      "price_label": "直播列表起价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "券满2000减820（账号资格待核验）",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    }
+  ],
+  "missing": [
+    "选中SKU价格",
+    "赠品资格及库存",
+    "商品稳定链接",
+    "销量排名口径"
+  ],
+  "source_record_file": "gemo-douyin-20261110-observations.json"
+}

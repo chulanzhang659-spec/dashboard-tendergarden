@@ -1,0 +1,125 @@
+{
+  "competitor_id": "gemo",
+  "platform": "抖音",
+  "shop_name": "GEMO金茉官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAAiCg9UDSfB2NxgV039KOs9fWiDbOlbKd54qn9WIr5IFUhM9WNmGDC9X-g81c3MdlT",
+  "live_url": "https://live.douyin.com/514304590352",
+  "captured_at": "2026-10-20T02:45:42.603Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日Browser Act正常登录网页：已加载5张直播商品卡，非销量TOP；未完成的规格和赠品条件保持未知。",
+  "extraction_method": "Browser Act当前渲染页面DOM；未下单、未领券、未入会",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11狂欢购】GEMO金茉AI智能大师水光仪家用焕亮童颜胶原美容仪",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 6992.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": "券满6500减380",
+      "promotion_copy": "【新品双生童颜】限时价5799；券满6500减380",
+      "raw_product_card": "1\n讲解中\n【双11狂欢购】GEMO金茉AI智能大师水光仪家用焕亮童颜胶原美容仪\n【新品双生童颜】限时价5799\n券满6500减380\n大促价\n¥6992\n¥7372\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-20T02:45:42.603Z",
+      "evidence": [
+        "../patrol-chrome-20261020/gemo-authenticated-list.json",
+        "../patrol-chrome-20261020/gemo-list.png"
+      ]
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11狂欢购】GEMO金茉AI智能大师水光仪家用焕亮紧致胶原美容仪",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 6992.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": "券满6500减380",
+      "promotion_copy": "【丽驻兰三文鱼】限时价5799；券满6500减380",
+      "raw_product_card": "2\n【双11狂欢购】GEMO金茉AI智能大师水光仪家用焕亮紧致胶原美容仪\n【丽驻兰三文鱼】限时价5799\n券满6500减380\n大促价\n¥6992\n¥7372\n领券抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-20T02:45:42.603Z",
+      "evidence": [
+        "../patrol-chrome-20261020/gemo-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【水光权益包】面部精华GEMO金茉AI智能大师水光官配焕亮护肤",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 188.0,
+      "price_label": "直播列表展示价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "体验链接，1+3号一起带走",
+      "raw_product_card": "- 已抢光 -\n3\n【水光权益包】面部精华GEMO金茉AI智能大师水光官配焕亮护肤\n体验链接，1+3号一起带走\n运费险7天无理由退货\n¥188\n去抢购",
+      "link_status": "列表标示已抢光，保留展示价",
+      "captured_at": "2026-10-20T02:45:42.603Z",
+      "evidence": [
+        "../patrol-chrome-20261020/gemo-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【李爽独家耗材福利】GEMO金茉AI智能水光搭配水光精华紧致补水家用",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 800.0,
+      "price_label": "直播列表起售价，未选SKU、未结算",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "",
+      "raw_product_card": "4\n【李爽独家耗材福利】GEMO金茉AI智能水光搭配水光精华紧致补水家用\n运费险7天无理由退货\n¥800\n起\n去抢购",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-20T02:45:42.603Z",
+      "evidence": [
+        "../patrol-chrome-20261020/gemo-authenticated-list.json"
+      ]
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【福袋专属】PDRN水光晚霜屏障修护舒缓敏感肌补水保湿乳液面霜",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": null,
+      "price_label": "此卡片未显示价格，未知",
+      "gift_copy": null,
+      "gift_status": "未核实，保留未知",
+      "coupon_conditions": null,
+      "promotion_copy": "点击抽奖",
+      "raw_product_card": "5\n【福袋专属】PDRN水光晚霜屏障修护舒缓敏感肌补水保湿乳液面霜\n点击抽奖",
+      "link_status": "商品列表可读，稳定链接待补",
+      "captured_at": "2026-10-20T02:45:42.603Z",
+      "evidence": [
+        "../patrol-chrome-20261020/gemo-authenticated-list.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品选中SKU及价格",
+    "赠品适用规格和完整资格",
+    "稳定商品ID与商品链接",
+    "第二个同规格同优惠可比快照"
+  ]
+}

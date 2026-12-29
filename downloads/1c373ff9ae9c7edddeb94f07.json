@@ -1,1 +1,95 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"9RXDaZ2Mr2jPEthp","ciphertext":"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"}
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "抖音",
+  "shop_name": "绽媄娅官方旗舰店",
+  "shop_url": "https://www.douyin.com/user/MS4wLjABAAAAiPyXdMd6GfuE48PxFyA1LgyZFtyAUq76NH0ELICPI54",
+  "live_url": "https://live.douyin.com/500565556514",
+  "captured_at": "2026-11-03T09:49:26.497391+08:00",
+  "capture_status": "partial_capture",
+  "scope": "已逐店打开抖音直播间并读取最多5条商品卡；列表价和活动文案仅作当时快照，选中SKU、赠品资格和销量排名未核验。",
+  "extraction_method": "Browser Act读取正常Chrome网页可见商品列表；未进入结算或读取隐藏接口",
+  "products": [
+    {
+      "rank": 1,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11抢购】绽美娅PDRN能量棒2.0次抛精华舒缓紧致抗皱绽媄娅",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 329.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "保价双11！到手51件！（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "券满300减40；券后价（账号资格待核验）",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 2,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【到手108件超值囤货】绽美娅双球PDRN能量棒2.0次抛精华紧致绽媄娅",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 609.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "巨划算 到手98支同款还送精华（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 3,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【双11抢购】绽美娅PDRN能量棒2.0次抛精华液舒缓绽媄娅修护淡纹",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 189.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": null,
+      "gift_reason": "独立赠品条件待核验",
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 4,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【送礼盒装】绽媄娅球PDRN能量棒2.0次抛精华抗皱紧致淡纹绽美娅",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 429.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "42支+面霜！拍1到手55件（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    },
+    {
+      "rank": 5,
+      "rank_basis": "直播商品列表展示顺序，非销量排名",
+      "title": "【到手56件】绽美娅PDRN能量棒2.0次抛精华舒缓修护紧致抗皱绽媄娅",
+      "product_id": null,
+      "product_url": null,
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 309.0,
+      "price_label": "直播列表展示价，未核验选中SKU",
+      "gift_copy": "尝鲜装 到手46支同款还送面膜（仅列表宣传，条件待核验）",
+      "gift_reason": null,
+      "coupon_conditions": "未核实",
+      "link_status": "直播列表可见；商品稳定链接待核验"
+    }
+  ],
+  "missing": [
+    "选中SKU价格",
+    "赠品资格及库存",
+    "商品稳定链接",
+    "销量排名口径"
+  ],
+  "source_record_file": "zhanmeiya-douyin-20261103-observations.json"
+}

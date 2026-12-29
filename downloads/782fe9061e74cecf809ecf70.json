@@ -1,1 +1,47 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"WeWoZXT1Ku/DfBGY","ciphertext":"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"}
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "天猫",
+  "shop_name": "绽媄娅旗舰店",
+  "shop_url": "https://zhanmeiya.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-11-19T09:47:02.602964+08:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-11-19 登录淘宝买家网页逐店核验店铺，并进入首个可见商品详情；数字展示价、页面优惠提示和可见规格组合已留证。未选择SKU、未进入结算，不把页面起价当成交价。",
+  "products": [
+    {
+      "rank": "首个可见商品链接",
+      "rank_basis": "店铺页首个可进入商品，不代表销量排名",
+      "title": "绽美娅精华球PDRN能量棒面部保湿修护紧致抗皱次抛精华液绽媄娅",
+      "product_id": "866979537342",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=7&id=866979537342&mi_id=0000ZWD0Yq45TEJDbKjwJlljmnwmeauZ4sXr1W6H-PCSLqk&pisk=g7lqY2cSFId41Bl2jzVNT0WzytFYOSxIjfZ_SV0gloqcCfNZQ0iElZ9xSPcZf0V_InFj_0oib1MjGSwMsuoc1-GZW1ziScLYfEpSkqFTsHtQ_BgxkLjduBc4m70oyySGnLw0U8zv8HtBOCJcr5-2AmNyIoBu8yVgo-X0ZUzLJlVgnsjkzP41mlqmj4Yz2PsGn14cZ_4L7PVGsPXkZy4Vnsf0mz2u2PVgjcVipPcn6gz_nFbJ-JyOTyw4xqqPT4hzoPBxuu5G_bP33kqQ41fiar374IvhTdZnpowQU0A5g5uu7ceK1HCYmJl-QJcBb_3upoNjiWJOxkD-42eiZHfay4uoCRlWYQySZqH7UYKJODPqbJc0UNYtz4kuaAPwBMqne0uLIbxh_zHrDbPSiF9YGvgI6JcDgME7pPoTpftdMo2G4ksTruAo6xSGQ-48zkTyz_JRkVceRPcABOevkzrBo-XOB--bzkT-FOBTh1UzAEAP.&rn=f3df3c861ed9216d95ef24ef40549d79&scene=taobao_shop&spm=a1z10.3-b-s.w4011-25708874955.43.20ee3337ro3LgJ",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 169.0,
+      "display_price_kind": "detail",
+      "price_label": "店铺优惠后起价；规格未选中，非最终结算价",
+      "alternative_price": 252.0,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": "1盒 到手44支 万人加购 2盒 到手96支 15支 到手24支-新客尝鲜装 推荐 15.0支 能量棒2.0+超能霜（轻盈版",
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "页面已享受提示：官方立减12%省31元 券满252减52; 页面可再享提示：满200减25 淘金币可抵2.52元起 国家贴息3期免息（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "1盒 到手44支 万人加购 2盒 到手96支 15支 到手24支-新客尝鲜装 推荐 15.0支 能量棒2.0+超能霜（轻盈版",
+      "evidence": [
+        "daily-refresh-20261119/tmall-frontend-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余商品与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未完整核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 淘宝买家网页；逐店打开商品详情",
+  "raw_audit_files": [
+    "daily-refresh-20261119/tmall-frontend-audit.json"
+  ],
+  "source_record_file": "zhanmeiya-tmall-20261119-observations.json"
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "capture_key": "gemo",
+    "competitor_id": "gemo",
+    "shop_name": "GEMO金茉官方旗舰店",
+    "shop_links": [
+      "https://haohuo.jinritemai.com/views/shop/index?id=LOAREgrj"
+    ],
+    "captured_at": "2026-11-30T02:21:12.009Z",
+    "period": "近30天 (2026/10/31 ~ 2026/11/29)",
+    "metrics": {
+      "销售额": "1000w+",
+      "销量": "2.5w-5w",
+      "销售均价": "1400-1600",
+      "带货商品": "105",
+      "带货视频": "856",
+      "带货直播": "1102",
+      "带货达人": "386"
+    },
+    "daily_rows": [
+      {
+        "date": "2026/11/29",
+        "sales": "10w-25w",
+        "volume": "0-250",
+        "orders": "0-250",
+        "views": "944",
+        "conversion": "0-5%",
+        "products": "40",
+        "active_products": "11",
+        "videos": "15",
+        "lives": "40",
+        "creators": "29"
+      },
+      {
+        "date": "2026/11/28",
+        "sales": "25w-50w",
+        "volume": "250-500",
+        "orders": "250-500",
+        "views": "7187",
+        "conversion": "0-5%",
+        "products": "43",
+        "active_products": "22",
+        "videos": "82",
+        "lives": "37",
+        "creators": "64"
+      },
+      {
+        "date": "2026/11/27",
+        "sales": "25w-50w",
+        "volume": "250-500",
+        "orders": "250-500",
+        "views": "7246",
+        "conversion": "0-5%",
+        "products": "39",
+        "active_products": "19",
+        "videos": "20",
+        "lives": "45",
+        "creators": "40"
+      },
+      {
+        "date": "2026/11/26",
+        "sales": "25w-50w",
+        "volume": "250-500",
+        "orders": "250-500",
+        "views": "8134",
+        "conversion": "0-5%",
+        "products": "39",
+        "active_products": "18",
+        "videos": "85",
+        "lives": "45",
+        "creators": "71"
+      },
+      {
+        "date": "2026/11/25",
+        "sales": "25w-50w",
+        "volume": "250-500",
+        "orders": "250-500",
+        "views": "8106",
+        "conversion": "0-5%",
+        "products": "40",
+        "active_products": "22",
+        "videos": "26",
+        "lives": "47",
+        "creators": "45"
+      },
+      {
+        "date": "2026/11/24",
+        "sales": "100w-250w",
+        "volume": "500-1000",
+        "orders": "250-500",
+        "views": "1.2w",
+        "conversion": "0-5%",
+        "products": "39",
+        "active_products": "20",
+        "videos": "41",
+        "lives": "46",
+        "creators": "55"
+      },
+      {
+        "date": "2026/11/23",
+        "sales": "100w-250w",
+        "volume": "500-1000",
+        "orders": "500-1000",
+        "views": "1.6w",
+        "conversion": "0-5%",
+        "products": "40",
+        "active_products": "22",
+        "videos": "102",
+        "lives": "42",
+        "creators": "72"
+      },
+      {
+        "date": "2026/11/22",
+        "sales": "250w-500w",
+        "volume": "1000-2500",
+        "orders": "500-1000",
+        "views": "2.5w",
+        "conversion": "0-5%",
+        "products": "46",
+        "active_products": "27",
+        "videos": "111",
+        "lives": "48",
+        "creators": "74"
+      },
+      {
+        "date": "2026/11/21",
+        "sales": "50w-100w",
+        "volume": "500-1000",
+        "orders": "250-500",
+        "views": "1.1w",
+        "conversion": "0-5%",
+        "products": "42",
+        "active_products": "28",
+        "videos": "87",
+        "lives": "45",
+        "creators": "64"
+      }
+    ],
+    "identity_status": "verified_exact_profile",
+    "identity_basis": "与既有核验记录店铺ID一致；账号关联状态沿用原核验日期，不把同名当匹配",
+    "limitation": "近30天为滚动区间估计；逐日只包含当前已加载分页；旧月度历史保留其原采集日期"
+  }
+]

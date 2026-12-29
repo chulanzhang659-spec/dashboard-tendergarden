@@ -1,1 +1,48 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"mz/+939CmsQsyW2m","ciphertext":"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"}
+{
+  "competitor_id": "gemo",
+  "platform": "天猫",
+  "shop_name": "GEMO金茉旗舰店",
+  "shop_url": "https://gemomrgj.tmall.com",
+  "shop_scope": "已核验商品页所示店铺",
+  "captured_at": "2026-10-26T03:41:29.776630+00:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-10-26 登录买家网页逐店复查1款历史样本；核验数字展示价及页面优惠提示。选中规格、结算价和独立赠品资格尚未核验。",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "历史样本复查，不代表当日销量排名",
+      "title": "GEMO金茉经典抗皱美容仪家用面部提拉超深度紧致提拉",
+      "product_id": "705788941344",
+      "product_url": "https://detail.tmall.com/item.htm?id=705788941344",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 6149.0,
+      "display_price_kind": "detail",
+      "price_label": "页面展示起价；规格未选中，非最终结算价",
+      "alternative_price": 11619.0,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "页面已享受提示：官方立减15%省1743元 立减3727元; 页面可再享提示：领消费券后约¥5499 6期免息 约¥1025/期起（资格未核验）",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 【28天半永久抗衰】抗衰美容仪+金箔凝露100g*4瓶 推荐 【全年凝露套餐】抗衰美容仪+金箔凝露100g*7瓶",
+      "raw_price_excerpt": "票\n多人评价\"整体满意\"\n超2千人加购\n店铺优惠后\n￥\n6149\n起\n优惠前￥11619起\n热卖中\n下单立抢\n已享受:\n官方立减15%省1743元\n立减3727元\n新增商品价格解释功能\n知道了\n可再享:\n领消费券后约¥5499\n6期免息 约¥1025/期起\n预计5小时内发货，预计后天送达\n快递: 免运费\n广东东莞 至 上海市 宝山区 \n退货宝88VIP退货包运费假一赔四极速退款7天无理由退换上门取退\n信用卡支付\n颜色分类\n切",
+      "evidence": [
+        "daily-refresh-20261026/tmall-first-samples.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余历史样本与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 买家网页；2026-10-26 逐店打开商品详情",
+  "raw_audit_files": [
+    "tmall-first-samples.json"
+  ],
+  "source_record_file": "gemo-tmall-20261026-observations.json"
+}

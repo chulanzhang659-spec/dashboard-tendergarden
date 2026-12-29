@@ -1,0 +1,74 @@
+{
+  "competitor_id": "zhanmeiya",
+  "platform": "天猫",
+  "shop_name": "绽媄娅旗舰店",
+  "shop_url": "https://zhanmeiya.tmall.com",
+  "captured_at": "2026-10-20T04:37:17.139Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日正常打开天猫商品详情并复查历史样本首款；规格未选中；当日总价只记录完整显示的数值；累计复查历史样本2款",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【李佳琦直播间双11尾款日付定金】绽美娅PDRN能量棒2.0-绽媄娅zb",
+      "product_id": "976443315349",
+      "product_url": "https://detail.tmall.com/item.htm?id=976443315349",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "price_label": "页面展示为预售定金、起价或遮罩价，当前选中规格总成交价未完整显示",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "今日商品页未取得可确认的独立赠品条件",
+      "coupon_conditions": "具体领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格未选中",
+      "unavailable_reason": "选中规格总价未完整显示",
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    },
+    {
+      "rank": "旧样本2",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【李佳琦直播间双11尾款日付定金】绽美娅祛痘次抛多版-绽媄娅 zb",
+      "product_id": "1040294384324",
+      "product_url": "https://detail.tmall.com/item.htm?id=1040294384324",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "price_label": "预售定金、起价或遮罩价；选中规格总价未完整显示",
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "当日未取得可确认的独立赠品条件",
+      "coupon_conditions": "领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格未选中",
+      "unavailable_reason": "选中规格总价未完整显示",
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "选中SKU总价被预售定金／遮罩价替代，保持未知",
+    "其余历史样本商品及当日销量TOP未核验",
+    "当前赠品、会员及优惠适用条件未完整核验"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "绽媄娅紧致淡纹贴骨面膜补水保湿修护抗皱熬夜胶原官方正品绽美娅",
+    "绽媄娅钝感力精华修护紧致面部补水保湿舒缓抗皱敏感肌正品绽美娅",
+    "绽媄娅丰盈紧致淡纹贴骨Pro精华抗皱淡细纹修护保湿舒缓女绽美娅",
+    "【张予曦同款】绽媄娅祛痘控油次抛3.0改善面部痘痘精华液绽美娅",
+    "绽媄娅丰盈紧致淡纹贴骨Pro精华液面部保湿修护抗皱舒缓女绽美娅",
+    "【张予曦同款】绽美娅精华球PDRN能量棒修护紧致抗皱次抛绽媄娅",
+    "【天猫u先】绽媄娅祛痘小绿管控油次抛敏感肌精华液5支装绽美娅",
+    "绽媄娅球PDRN超能霜修护紧致抗皱焕亮退红面部舒缓保湿面霜绽美娅",
+    "绽媄娅钝感力焕能修护安肌涂抹面膜补水保湿舒缓紧致敏感肌绽美娅",
+    "【李佳琦直播间双11尾款日付定金】绽美娅祛痘次抛多版-绽媄娅 zb"
+  ],
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ]
+}

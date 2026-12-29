@@ -1,0 +1,19 @@
+{
+  "competitor_id": "pier-auge",
+  "platform": "天猫",
+  "shop_name": "Pier Augé海外旗舰店（用户提供入口）",
+  "shop_url": "https://pierauge.tmall.hk/shop/view_shop.htm",
+  "shop_scope": "海外店；与国内佩尔赫乔官旗分开",
+  "captured_at": "2026-10-20T04:02:10.234126+00:00",
+  "capture_status": "blocked_access",
+  "scope": "10月20日再次打开海外店入口，未取得商品卡或详情；国内店首款已另行复查，不替代海外店",
+  "products": [],
+  "missing": [
+    "海外店当日商品、SKU价格、优惠及赠品"
+  ],
+  "blocker": "海外店页无可读商品卡；单独商品入口未取得",
+  "method": "browser-act Chrome 正常网页",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json"
+  ]
+}

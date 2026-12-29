@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-11-12T01:55:40.110Z",
+  "url": "https://art.nint.com/stat-ali-new?cid=121408011&site=ali&rcid=2011010113",
+  "period": [
+    "2026-11",
+    "2026-11"
+  ],
+  "top": "30",
+  "filters": [
+    {
+      "name": "StatAliNewSearchForm[report_type]",
+      "value": "month",
+      "label": "月报表"
+    },
+    {
+      "name": "StatAliNewSearchForm[is_mall][]",
+      "value": "1",
+      "label": "天猫全部"
+    },
+    {
+      "name": "StatAliNewSearchForm[orderType]",
+      "value": "1",
+      "label": "销量"
+    },
+    {
+      "name": "StatAliNewSearchForm[include_other_bid]",
+      "value": "0",
+      "label": "否"
+    }
+  ],
+  "summary": [
+    [
+      [
+        "",
+        "行业类目销售额",
+        "",
+        "TOP品牌类目份额占比 (销售额)",
+        "",
+        "TOP3品牌类目份额占比 (销售额)",
+        "",
+        "TOP7品牌类目份额占比 (销售额)",
+        "",
+        "品牌总数量"
+      ],
+      [
+        "86,643,842",
+        "66.72%",
+        "26.83%",
+        "36.44%",
+        "1,260"
+      ],
+      [],
+      [
+        "",
+        "行业类目销量",
+        "",
+        "TOP品牌类目份额占比 (销量)",
+        "",
+        "TOP3品牌类目份额占比 (销量)",
+        "",
+        "TOP7品牌类目份额占比 (销量)"
+      ],
+      [
+        "547,291",
+        "63.23%",
+        "23.37%",
+        "33.32%"
+      ]
+    ]
+  ],
+  "ranking": [],
+  "brand": "tender-garden",
+  "category": "涂抹面膜",
+  "complete_month": false,
+  "scope_note": "2026-11-12采集时本月累计；源页未给精确业务截止日，不是完整自然月或日报。天猫全部。",
+  "filename": "latest-nint-categories-category-tender-garden-2026-11.json"
+}

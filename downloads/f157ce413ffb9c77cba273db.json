@@ -1,1 +1,75 @@
-{"version":1,"algorithm":"AES-256-GCM","kdf":"PBKDF2-HMAC-SHA-256","iterations":600000,"salt":"sGK4JNTFataefpvsOMj3Hg==","iv":"X7wiwsywqOJMS24+","ciphertext":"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"}
+{
+  "competitor_id": "gemo",
+  "platform": "天猫",
+  "shop_name": "GEMO金茉旗舰店",
+  "shop_url": "https://gemomrgj.tmall.com",
+  "captured_at": "2026-10-20T04:37:51.759Z",
+  "capture_status": "partial_capture",
+  "scope": "10月20日正常打开天猫商品详情并复查历史样本首款；选中规格已核验；当日总价只记录完整显示的数值；累计复查历史样本2款",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "GEMO金茉经典抗皱美容仪家用面部提拉超深度紧致提拉",
+      "product_id": "705788941344",
+      "product_url": "https://detail.tmall.com/item.htm?id=705788941344&skuId=6311222103498",
+      "sku": "【28天半永久抗衰】抗衰美容仪+金箔凝露100g*4瓶 推荐",
+      "selected_sku_display_price": null,
+      "price_label": "页面展示为预售定金、起价或遮罩价，当前选中规格总成交价未完整显示",
+      "alternative_price": null,
+      "alternative_price_condition": null,
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "今日商品页未取得可确认的独立赠品条件",
+      "coupon_conditions": "具体领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": "选中规格总价未完整显示",
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    },
+    {
+      "rank": "旧样本2",
+      "rank_basis": "复查历史已核验商品，不代表今日销量排名",
+      "title": "【U先渠道专享】GEMO金茉无菌皮肤修复贴水光仪器搭配修护面膜",
+      "product_id": "962989156452",
+      "product_url": "https://detail.tmall.com/item.htm?abbucket=0&id=962989156452&mi_id=0000FnHFH72ftAv061NpnoczycnAqibE6StAmcx8ftp6iFs&rn=49e50bd454f84ed270754736e14eaeca&skuId=5895932588287",
+      "sku": "2片装（无赠品）",
+      "selected_sku_display_price": 12.78,
+      "price_label": "2026-10-20 选中2片装，平台加补后价；优惠前￥12.9",
+      "bundle_contents_raw": "选中规格文案为“2片装（无赠品）”；未核验其它赠品条件",
+      "gift_copy": null,
+      "gift_reason": "当日未取得可确认的独立赠品条件",
+      "coupon_conditions": "领券、会员资格、叠加及结算未操作核实",
+      "link_status": "页面可打开；规格已选中",
+      "unavailable_reason": null,
+      "evidence": [
+        "tmall-known-skus-20261020-audit.json"
+      ]
+    }
+  ],
+  "missing": [
+    "选中SKU总价被预售定金／遮罩价替代，保持未知",
+    "其余历史样本商品及当日销量TOP未核验",
+    "当前赠品、会员及优惠适用条件未完整核验"
+  ],
+  "blocker": null,
+  "storefront_card_titles": [
+    "GEMO金茉经典抗皱美容仪家用面部提拉超深度紧致提拉",
+    "GEMO金茉复配水光炮抗皱美白紧致美容仪",
+    "【双11抢先购】GEMO金茉4R胶原机家用提拉紧致抗皱脸部美容仪",
+    "【外补胶原】GEMO金茉精华胶原冻4R胶原机搭配使用大厂同源",
+    "【双11抢先购】GEMO金茉冷光机面部冷提拉焕亮抗皱美容仪",
+    "【重磅新品】GEMO金茉双舱粉白瓶2025全新极速焕白黑科技面部精华",
+    "GEMO金茉购物金",
+    "GEMO金茉AI智能水光仪水光弹全球巨头料体套餐",
+    "【双11抢先购】GEMO金茉AI智能眼综合仪淡眼纹黑眼圈眼部美眼仪",
+    "【前100名付定加赠】GEMO金茉AI智能眼综合仪淡眼纹黑眼圈眼袋"
+  ],
+  "method": "browser-act Chrome 买家前台正常网页；10月20日逐店打开",
+  "raw_audit_files": [
+    "tmall-storefront-20261020-audit.json",
+    "tmall-known-skus-20261020-audit.json"
+  ],
+  "source_record_file": "gemo-tmall-20261020-observations.json"
+}

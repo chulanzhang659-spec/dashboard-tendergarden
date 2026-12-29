@@ -1,0 +1,47 @@
+{
+  "competitor_id": "pier-auge",
+  "platform": "天猫",
+  "shop_name": "佩尔赫乔官方旗舰店",
+  "shop_url": "https://peierheqiao.tmall.com/category.htm",
+  "shop_scope": "国内官方旗舰店；不代表来源表海外旗舰店",
+  "captured_at": "2026-10-26T03:41:14.353914+00:00",
+  "capture_status": "partial_capture",
+  "scope": "2026-10-26 登录买家网页逐店复查1款历史样本；核验数字展示价及页面优惠提示。选中规格、结算价和独立赠品资格尚未核验。",
+  "products": [
+    {
+      "rank": "旧样本1",
+      "rank_basis": "历史样本复查，不代表当日销量排名",
+      "title": "【回购享30元券】法国佩尔赫乔融雪面膜修护抗皱免洗睡眠涂抹5ml",
+      "product_id": "873576774557",
+      "product_url": "https://detail.tmall.com/item.htm?id=873576774557",
+      "sku": null,
+      "selected_sku_display_price": null,
+      "list_display_price": 18.9,
+      "display_price_kind": "detail",
+      "price_label": "页面展示起价；规格未选中，非最终结算价",
+      "alternative_price": 19.9,
+      "alternative_price_condition": "页面显示优惠前起价或标价；规格未选中",
+      "bundle_contents_raw": null,
+      "gift_copy": null,
+      "gift_reason": "页面未取得独立额外赠品条件；不表示无赠品",
+      "coupon_conditions": "优惠资格、叠加和结算页未核验",
+      "link_status": "商品详情页可打开；页面数字展示价可见；规格未选中",
+      "unavailable_reason": "规格未选中，最终到手价及赠品资格未知",
+      "visible_sku_options_excerpt": "切换大图模式 5ml （融雪面膜5ml） 店长主推 2.2ml （3D抗衰精华1.1ml*2） 30ml （精粹水30ml） 35ml （融雪面膜5ml+精粹水30ml） 千人加购",
+      "raw_price_excerpt": "验很好\"\n回头客438人\n超1万人加购\n平台加补后\n￥\n18.9\n起\n优惠前￥19.9起\n先试后买\n预计后天送达\n快递: 免运费\n湖南长沙 至 上海市 宝山区 \n退货宝88VIP退货包运费假一赔四极速退款7天无理由退换\n信用卡支付\n净含量\n切换大图模式\n5ml （融雪面膜5ml）\n店长主推\n2.2ml （3D抗衰精华1.1ml*2）\n30ml （精粹水30ml）\n35ml （融雪面膜5ml+精粹水30ml）\n千人加购\n数量",
+      "evidence": [
+        "daily-refresh-20261026/tmall-first-samples.json"
+      ]
+    }
+  ],
+  "missing": [
+    "其余历史样本与当日销量TOP未核验",
+    "选中SKU价及结算价未核验",
+    "赠品内容与领取资格未核验"
+  ],
+  "blocker": null,
+  "method": "browser-act Chrome 买家网页；2026-10-26 逐店打开商品详情",
+  "raw_audit_files": [
+    "tmall-first-samples.json"
+  ]
+}
